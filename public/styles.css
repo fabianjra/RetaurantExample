@@ -1,0 +1,31 @@
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    background: #fff;
+    color: #222;
+    font-family: system-ui, sans-serif
+}
+
+main {
+    max-width: 900px;
+    margin: auto
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: auto
+}
+
+footer {
+    text-align: center;
+    padding: 16px;
+    font-size: 13px
+}
+
+a {
+    color: inherit
+}
