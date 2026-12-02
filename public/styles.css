@@ -29,3 +29,17 @@ footer {
 a {
     color: inherit
 }
+
+.legal-page main {
+    max-width: 800px;
+    padding: 24px;
+}
+
+.legal-page h1,
+.legal-page h2 {
+    line-height: 1.3;
+}
+
+.legal-page p {
+    line-height: 1.6;
+}
